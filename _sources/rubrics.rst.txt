@@ -45,7 +45,7 @@ Is the report at least 10 pages long (excluding references)?
 
 1.2. Outline
 ~~~~~~~~~~~~
-Does the report follow the required outline? i.e., 1. Introduction, 2. Problem Formulation, 3. Dataset. 4. Methods, 5. Results, 6. Conclusion & Discussion, and 7. Bibliography/References.
+Does the report follow the required outline? i.e., 1. Introduction, 2. Problem Formulation, 3. Dataset. 4. Methods, 5. Results, 6. Conclusion & Discussion, and 7. Bibliography/References 8. AI Disclosure Statement
 
 .. list-table::
    :widths: 60 40
