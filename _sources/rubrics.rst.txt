@@ -47,6 +47,8 @@ Is the report at least 10 pages long (excluding references)?
 ~~~~~~~~~~~~
 Does the report follow the required outline? i.e., 1. Introduction, 2. Problem Formulation, 3. Dataset. 4. Methods, 5. Results, 6. Conclusion & Discussion, and 7. Bibliography/References 8. AI Disclosure Statement
 
+**AI disclosure specifies which AI tool(s) were used and provides the exact prompts. If AI tools were not used, it has been explicitly state that no AI tools were used. Penalty up to 5 points for incomplete AI disclosure.**
+
 .. list-table::
    :widths: 60 40
    :header-rows: 0
