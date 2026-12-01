@@ -35,7 +35,7 @@ The project topic-specific instructions are described on the project webpage.
 Is the report at least 10 pages long (excluding references)?
 
 .. list-table::
-   :widths: 60 40
+   :widths: 80 20
    :header-rows: 0
 
    * - No, the report clearly contains unnecessary page breaks, empty spaces, or large margins (>1 inch) to fit the minimum page length. 
